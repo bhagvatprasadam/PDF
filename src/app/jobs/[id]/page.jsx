@@ -100,7 +100,7 @@ export default function JobStatusPage() {
       </Link>
 
       {/* Google AdSense Banner - Top */}
-      <AdBanner adSlot="1000000004" />
+      <AdBanner adSlot="4471594325" />
 
       {/* Grid: Main card on left, Sidebar Ad on right */}
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mt-8 items-start">
@@ -262,12 +262,12 @@ export default function JobStatusPage() {
 
           <div className="w-full flex flex-col gap-4">
             <span className="text-zinc-500 text-xs font-bold uppercase tracking-wider select-none text-center lg:text-left block">Advertisement</span>
-            <AdBanner adSlot="1000000005" adFormat="vertical" responsive="false" />
+            <AdBanner adSlot="4471594325" adFormat="vertical" responsive="false" />
           </div>
         </div>
 
         <div className="w-full mt-8">
-          <AdBanner adSlot="1000000003" />
+          <AdBanner adSlot="4471594325" />
         </div>
       </div>
     </div>

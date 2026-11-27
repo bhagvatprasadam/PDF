@@ -3,7 +3,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { usePathname } from 'next/navigation';
 
-export default function AdBanner({ adSlot, adFormat = 'auto', responsive = 'true' }) {
+export default function AdBanner({
+  adSlot = '4471594325',
+  adFormat = 'auto',
+  responsive = 'true'
+}) {
   const pathname = usePathname();
   const loaded = useRef(false);
   const [isLocal, setIsLocal] = useState(true);
@@ -48,7 +52,7 @@ export default function AdBanner({ adSlot, adFormat = 'auto', responsive = 'true
   }
 
   return (
-    <div className="w-full my-6 flex justify-center overflow-hidden min-h-[90px] bg-black/10 rounded-lg border border-zinc-800/40">
+    <div className="w-full my-6 flex justify-center overflow-hidden">
       <ins
         className="adsbygoogle"
         style={{ display: 'block', width: '100%' }}

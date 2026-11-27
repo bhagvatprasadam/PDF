@@ -1238,7 +1238,7 @@ export default function ToolPage() {
             </div>
           </div>
           {/* Google AdSense Banner */}
-          <AdBanner adSlot="1000000002" />
+          <AdBanner adSlot="4471594325" />
         </div>
       </div>
     </div>
